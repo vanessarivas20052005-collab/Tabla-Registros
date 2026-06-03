@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Matrícula</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="contenedor">
+
+        <h1>Sistema de Matrícula</h1>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre">
+
+        <label for="cuenta">Cuenta:</label>
+        <input type="text" id="cuenta">
+
+        <label for="carrera">Carrera:</label>
+        <input type="text" id="carrera">
+
+        <label for="asignatura">Asignatura:</label>
+        <input type="text" id="asignatura">
+
+        <button id="matricular">Matricular</button>
+
+    </div>
+
+    <div id="listado">
+
+        <h2>Estudiantes Registrados</h2>
+
+        <table id="tablaEstudiantes">
+
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cuenta</th>
+                    <th>Carrera</th>
+                    <th>Asignatura</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="cuerpoTabla"></tbody>
+
+        </table>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+</html>
